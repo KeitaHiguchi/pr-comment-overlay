@@ -1,0 +1,27 @@
+
+{
+  "name": "pr-comment-overlay",
+  "displayName": "PR Comment Overlay",
+  "description": "GitHub PR comment visualization tool.",
+  "version": "0.1.0",
+  "engines": { "vscode": "^1.85.0" },
+  "activationEvents": ["onCommand:prCommentOverlay.sync"],
+  "main": "./dist/extension.js",
+  "contributes": {
+    "commands": [
+      {
+        "command": "prCommentOverlay.sync",
+        "title": "PR Comment Overlay: Sync PR Comments"
+      }
+    ]
+  },
+  "scripts": {
+    "compile": "tsc -p .",
+    "watch": "tsc -watch -p ."
+  },
+  "devDependencies": {
+    "typescript": "^5.4.0",
+    "@types/vscode": "^1.85.0",
+    "@types/node": "^20.0.0"
+  }
+}
