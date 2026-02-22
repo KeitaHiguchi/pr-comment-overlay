@@ -1,17 +1,9 @@
 
-# PR Comment Overlay (VSCode Extension)
+# PR Comment Overlay (v0.3.2)
 
-GitHub Pull Request のコメントをVSCode上で可視化する開発支援ツール。
+Fix: call `gh api graphql` via `execFile` and pass the GraphQL query as a raw argument (no JSON.stringify),
+avoiding quoting issues on Windows/Git Bash.
 
-## Features (MVP)
-
-- PR番号入力
-- コメント同期（ダミー）
-- コメント一覧UI（雛形）
-- 行ハイライト
-
-## Development
-
-npm install
-npm run watch
-F5 → Extension Host
+## Usage
+- Run `PR Comment Overlay: Sync PR Comments`
+- Input PR number (current repo) or PR URL.
